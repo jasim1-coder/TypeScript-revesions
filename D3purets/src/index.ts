@@ -9,7 +9,7 @@
 // }
 class User {
 
-    private _courseCount = 1
+    protected _courseCount = 1
 
     readonly city : string = "Jaipur"
     constructor(
@@ -42,6 +42,13 @@ class User {
 const jasim = new User("j@j.com","jasim")
 
 
+
+class subUser extends User {
+    isFamily : boolean = true;
+    changeCourseCount(){
+        this._courseCount = 9;
+    }
+}
 
 
 // jasim.deleteToken()
